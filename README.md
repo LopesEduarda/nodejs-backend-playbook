@@ -1,6 +1,6 @@
 # 📚 Guia de Estudos - Back-end Node.js
 
-Este repositório contém material de revisão organizado por tópicos essenciais para desenvolvedores back-end pleno em Node.js.
+Este repositório contém material de revisão organizado por tópicos essenciais para desenvolvedores back-end em Node.js.
 
 ## 📖 Índice
 
